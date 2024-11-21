@@ -6,7 +6,7 @@
 
 ## **How to Run:**
 1. Install the required programs.
-2. Download a copy of the source code from the [repository] (https://github.com/COMP3607-Team-16-Group-Project/Team-16-Project-Repository.git).
+2. Download a copy of the source code from the [repository](https://github.com/COMP3607-Team-16-Group-Project/Team-16-Project-Repository.git "GitHub Link to Team 16 Project Repository").
 3. Open your copy of the project in VsCode.
 4. Navitgate to comp3607_team_16_group_project -> input. Place a zipped copy of the COMP2603 Assignment 1 you would like to evaluate into this folder.
 5. Navitgate to comp3607_team_16_group_project -> src -> main -> java -> com -> example -> App.java
