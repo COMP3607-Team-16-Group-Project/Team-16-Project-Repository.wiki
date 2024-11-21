@@ -14,7 +14,7 @@
 ```
 File assignmentFile = new File("input\\Jane_Doe_816036030_A1.zip");//Define directory for input file.
 ```
-could change to:
+could change to this:
 ```
 File assignmentFile = new File("input\\John_Doe_816024202_A1.zip");//Define directory for input file.
 ```
