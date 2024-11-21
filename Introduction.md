@@ -1,15 +1,15 @@
 
-## *Team Members*
-| <u>Team Member Name</u> | <u>GitHub Username</u> | <u>Project Contribution</u> |
+## **Team Members**
+| <u>**Team Member Name**</u> | <u>**GitHub Username**</u> | <u>**Project Contribution**</u> |
 | ----------- | ----------- | ----------- |
 | Rian Ramdin | Llamachops | Documentation |
 | Kyle Mc Intosh | Kyle-McIntosh | Documentation |
 | Riyaz Hosein | Razzikins | Documentation |
 | Javonte Baldeo | Javonte29 | Source Code |
 | Teal Trim | TealTrim | Source Code |
-## *Project Purpose / Overview*
+## **Project Purpose / Overview**
 The project is expected to deliver an automated judge system meant to assess Java programming assignments that will be submitted in a zipped format. It will check the correctness of the code against a defined assignment specification, display description for passed and failed test cases and also give overall grades to submissions. A PDF report will be generated with comments where necessary. Originally it is designed for grading the Object Oriented programming 1 courses in order to simplify the grading process.
-## *Project Scope*
+## **Project Scope**
 ### In Scope:
 - Zip File Submission: The system will only accept one ZIP file in which case it may contain one or several Java source code files. The program's source must be altered for each new assignment to be graded and the program must be re-ran.
 - Correctness Evaluation: Code will be assessed using the test cases provided on the assignment specification.
