@@ -6,4 +6,7 @@
 | Riyaz Hosein | Razzikins | Documentation |
 | Javonte Baldeo | Javonte29 | Source Code |
 | Teal Trim | TealTrim | Source Code |
-## **Project Scope and Purpose**
+## **Project Purpose / Overview**
+[CONTENT]
+## **Project Scope**
+[CONTENT]
