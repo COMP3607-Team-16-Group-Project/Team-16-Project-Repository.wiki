@@ -1,5 +1,5 @@
 # **Testing Documentation**
-### **AppTest.java:**
+## **AppTest.java:**
 There was nothing worth testing in this module.
 ```
 //-------------------------------
@@ -64,7 +64,7 @@ public class AppTest
 //--------------------------------------------------------------------------------------------------------------------------
 ```
 Author: Teal
-### **JavaFileEvaluatorTest.java:**
+## **JavaFileEvaluatorTest.java:**
 | <u>**Unit Test**</u> | <u>**Module Testsed**</u> | <u>**Result**</u> | <u>**Comments**</u> |
 | ----------- | ----------- | ----------- | ----------- |
 | testEvaluateFiles() | JavaFileEvaluator.evaluate | Passed | No Comments. |
@@ -152,7 +152,7 @@ class JavaFileEvaluatorTest {
 //--------------------------------------------------------------------------------------------------------------------------
 ```
 Author: Teal
-### **MethodBehaviourTest.java:**
+## **MethodBehaviourTest.java:**
 | <u>**Unit Test**</u> | <u>**Module Testsed**</u> | <u>**Result**</u> | <u>**Comments**</u> |
 | ----------- | ----------- | ----------- | ----------- |
 | testEvaluateWithValidMethod() | MethodBehavior.evaluate | Failed | Initially passed but currently fails due to last minute project restructures. |
@@ -240,7 +240,7 @@ class MethodBehaviorTest {
 //--------------------------------------------------------------------------------------------------------------------------
 ```
 Author: Javonte
-### **NamingConventionTest.java:**
+## **NamingConventionTest.java:**
 | <u>**Unit Test**</u> | <u>**Module Testsed**</u> | <u>**Result**</u> | <u>**Comments**</u> |
 | ----------- | ----------- | ----------- | ----------- |
 | testEvaluate() | NamingConvention.evaluate | Passed | No Comments. |
@@ -289,7 +289,7 @@ class NamingConventionTest {
 //--------------------------------------------------------------------------------------------------------------------------
 ```
 Author: Teal
-### **PDFReportGeneratorTest.java:**
+## **PDFReportGeneratorTest.java:**
 | <u>**Unit Test**</u> | <u>**Module Testsed**</u> | <u>**Result**</u> | <u>**Comments**</u> |
 | ----------- | ----------- | ----------- | ----------- |
 | testGenerateReport() | PDFReportGenerator.generateReport | Passed | No Comments. |
@@ -393,7 +393,7 @@ class PDFReportGeneratorTest {
 //--------------------------------------------------------------------------------------------------------------------------
 ```
 Author: Javonte
-### **SubmissionProcessorTest.java:**
+## **SubmissionProcessorTest.java:**
 | <u>**Unit Test**</u> | <u>**Module Testsed**</u> | <u>**Result**</u> | <u>**Comments**</u> |
 | ----------- | ----------- | ----------- | ----------- |
 | testProcessSubmission() | SubmissionProcessor.getJavaFiles | Passed | Initially passed but currently fails due to last minute project restructures. |
