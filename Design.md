@@ -123,9 +123,9 @@ __Benefits:__
 Enables individual strategies to modify their behavior but does not affect the flow of evaluation.
 
 ## __Conformance to SOLID Principles__
-[We might just remove this bit for time.]
+The system was built with SOLID principles in mind and likely adheres to most if not all SOLID principles.
 ## __Class Diagram__
-[Image Goes Here.]
+![Team 16's Class Diagram](https://imgur.com/a/GRwsBEi)
 ## __Class and Method Documentation__
 
 ### __SubmissionProcessor Class__
