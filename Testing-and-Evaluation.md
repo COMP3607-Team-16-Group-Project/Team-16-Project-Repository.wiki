@@ -443,4 +443,4 @@ class SubmissionProcessorTest {
 ```
 Author: Javonte
 # **Demo Video Link**
-*Link: https://youtu.be/qlwVezyDUxk?si=IUe71VB3tdI1ya-R
+* Link: https://youtu.be/qlwVezyDUxk?si=IUe71VB3tdI1ya-R
