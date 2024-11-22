@@ -1,4 +1,3 @@
-
 ## **Team Members**
 | <u>**Team Member Name**</u> | <u>**GitHub Username**</u> | <u>**Project Contribution**</u> |
 | ----------- | ----------- | ----------- |
